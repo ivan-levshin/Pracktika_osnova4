@@ -5,14 +5,23 @@
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="Pracktika_osnova4.MainWindow"
         Title="Pracktika_osnova4"
-        Icon="C:\Users\Левшин Иван\source\repos\Pracktika_osnova4\Pracktika_osnova4\Assets\cutting.ico"
         Background="Aquamarine">
 
     
     <StackPanel>
-
-        <MenuItem Header="Настройки"
+ 
+        <Menu>
+            <MenuItem Header="Настройки"
                   Click="OpenSettings_Click"/>
+            <MenuItem Header="Расчеты">
+                <Button Content="Прибыль с 1 единицы"
+                        Click="Button_Click_1"/>
+                <Button Content="Общая прибыль от партии"
+                        Click="Button_Click_2"/>
+                <Button Content="Рентабильность продаж"
+                        Click="Button_Click_3"/>
+            </MenuItem>
+        </Menu>
 
             <TextBlock Text="Прибыль с одной единицы"
                    FontSize="20"

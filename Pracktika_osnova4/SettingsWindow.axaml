@@ -1,7 +1,6 @@
 <Window xmlns="https://github.com/avaloniaui"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         x:Class="project.SettingsWindow"
-        Icon="C:\Users\Левшин Иван\source\repos\Pracktika_osnova4\Pracktika_osnova4\Assets\cutting.ico"
         Title="Меню"
         Width="300"
         Height="400"
@@ -13,41 +12,33 @@
                    FontSize="22"
                    HorizontalAlignment="Center"/>
 
-        <TextBlock Text="Переход между окнами"
-                   FontSize="16"/>
-
-        <Button Content="Первое окно"
-                Click="Window1_Click"/>
-
-        <Button Content="Второе окно"
-                Click="Window2_Click"/>
-
-        <Button Content="Третье окно"
-                Click="Window3_Click"/>
-
         <TextBlock Text="Ширина окна"
                    FontSize="16"/>
 
-        <Button Content="500 пикселей"
+        <RadioButton Content="500 пикселей"
                 Click="Width500_Click"/>
 
-        <Button Content="600 пикселей"
+        <RadioButton Content="600 пикселей"
                 Click="Width600_Click"/>
 
-        <Button Content="700 пикселей"
+        <RadioButton Content="700 пикселей"
                 Click="Width700_Click"/>
 
         <TextBlock Text="Цвет фона"
                    FontSize="16"/>
 
-        <Button Content="Белый"
+        <RadioButton Content="Белый"
                 Click="White_Click"/>
 
-        <Button Content="Голубой"
+        <RadioButton Content="Голубой"
                 Click="Blue_Click"/>
 
-        <Button Content="Жёлтый"
+        <RadioButton Content="Жёлтый"
                 Click="Yellow_Click"/>
+
+        <Button Content="Close"
+                Click="Button_Click"
+                HorizontalAlignment="Stretch"/>
 
     </StackPanel>
 </Window>

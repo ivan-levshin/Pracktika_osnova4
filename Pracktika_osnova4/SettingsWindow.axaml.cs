@@ -65,4 +65,9 @@ public partial class SettingsWindow : Window
     {
         target.Background = Brushes.Yellow;
     }
+
+    private void Button_Click(object? sender, RoutedEventArgs e)
+    {
+        Close();
+    }
 }

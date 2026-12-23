@@ -96,6 +96,24 @@ namespace Pracktika_osnova4
             SettingsWindow settings = new SettingsWindow(this);
             await settings.ShowDialog(this);
         }
+    
+     private void Button_Click_1(object? sender, RoutedEventArgs e)
+        {
+            new MainWindow().Show();
+            Close();
+        }
+
+        private void Button_Click_2(object? sender, RoutedEventArgs e)
+        {
+            new Window1().Show();
+            Close();
+        }
+
+        private void Button_Click_3(object? sender, RoutedEventArgs e)
+        {
+            new Window2().Show();
+            Close();
+        }
     }
 }
     
