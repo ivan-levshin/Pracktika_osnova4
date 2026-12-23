@@ -1,0 +1,64 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Pracktika_osnova4.Window2"
+        Icon="C:\Users\Левшин Иван\source\repos\Pracktika_osnova4\Pracktika_osnova4\Assets\cutting.ico"
+        Title="Window2">
+  <StackPanel Margin="25" Spacing="12">
+
+        <MenuItem Header="Настройки"
+                  Click="OpenSettings_Click"/>
+
+
+
+        <TextBlock Text="РЕНТАБЕЛЬНОСТЬ ПРОДАЖ"
+                   FontSize="20"
+                   FontWeight="Bold"
+                   Foreground="DarkBlue"
+                   HorizontalAlignment="Center"/>
+
+        <TextBlock Text="Название товара:" FontWeight="Bold"/>
+        <TextBox x:Name="ProductNameBox"
+                 Watermark="Введите название товара"/>
+
+        <TextBlock Text="Количество товара (шт.):"
+                   FontWeight="Bold"/>
+        <TextBox x:Name="QuantityBox"
+                 Watermark="Введите количество"/>
+
+        <TextBlock Text="Закупочная цена (руб.):"
+                   FontWeight="Bold"/>
+        <TextBox x:Name="PurchasePriceBox"
+                 Watermark="Введите закупочную цену"/>
+
+        <TextBlock Text="Цена продажи (руб.):"
+                   FontWeight="Bold"/>
+        <TextBox x:Name="SalePriceBox"
+                 Watermark="Введите цену продажи"/>
+
+      <CheckBox x:Name="LossWarningCheckBox"
+          Content="Выделить убыток предупреждением"/>
+
+        <Button Content="Рассчитать рентабельность"
+                Click="Button_Click"
+                Height="40"
+                Background="LightBlue"
+                FontWeight="Bold"
+                Margin="0,10,0,0"/>
+
+        <TextBlock Text="РЕЗУЛЬТАТ:"
+                   FontSize="17"
+                   FontWeight="Bold"
+                   Foreground="DarkBlue"
+                   Margin="0,15,0,0"/>
+
+        <TextBlock x:Name="ResultText"
+                   Text="Результат появится здесь"
+                   FontSize="16"
+                   FontWeight="Bold"
+                   TextWrapping="Wrap"/>
+
+    </StackPanel>
+</Window>
